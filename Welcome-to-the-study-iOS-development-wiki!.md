@@ -1,5 +1,3 @@
-## Welcome to the study-iOS-development wiki!
-
 This is for study purposes using differents concepts and frameworks.
 - Core data: following the raywenderlich article.
 - Magical records: following the raywenderlich article.
